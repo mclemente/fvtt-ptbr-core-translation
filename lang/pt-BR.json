@@ -2013,7 +2013,7 @@
   "SCENE.GridMeasurement": "Medidas",
   "SCENE.GridMechanics": "Mecânicas",
   "SCENE.GridSizeError": "Este redimensionamento reduziria o tamanho da grade abaixo de 50px. Se você quer reduzir para este tamanho, troque para Sem Grade primeiro e redefina a nova grade após o redimensionamento.",
-  "SCENE.GridResizeHint": "Use ALT + Roda do mouse, ALT + Seta para cima ALT + Seta para baixo para ajustar o tamanho da grade.",
+  "SCENE.GridResizeHint": "Use ALT + Roda do Mouse, ALT + Seta para Cima ALT + Seta para Baixo para ajustar o tamanho da grade.",
   "SCENE.GridPosition": "Deslocamento da Cena",
   "SCENE.GridPositionHint": "Use as Teclas de Seta para ajustar o deslocamento da cena.",
   "SCENE.GridReset": "Desfazer Mudanças",
